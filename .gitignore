@@ -1,6 +1,7 @@
 # Logs
 logs
 *.log
+.DS_Store
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -40,6 +41,12 @@ build/Release
 # Dependency directories
 node_modules/
 jspm_packages/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.py[cod]
 
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/

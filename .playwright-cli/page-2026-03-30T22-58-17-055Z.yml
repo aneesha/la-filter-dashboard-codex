@@ -1,0 +1,536 @@
+- main [ref=e4]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: Learning Analytics Dashboard
+        - heading "Actionable insights for Web Information Systems" [level=1] [ref=e12]
+        - paragraph [ref=e13]: Use one cohort filter across outreach and visual analytics, then move directly from pattern detection to tailored student communication.
+        - generic [ref=e14]:
+          - generic [ref=e16]: WIS2002
+          - generic [ref=e18]: 13 teaching weeks
+          - generic [ref=e20]: 30 enrolled students
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - paragraph [ref=e23]: Merged analytics dataset
+          - paragraph [ref=e24]: /Users/uqabakh1/research/2026/codex-projects/la-filter-dashboard-codex/data/merged_learning_analytics.csv
+        - generic [ref=e25]:
+          - paragraph [ref=e26]: Current cohort summary
+          - paragraph [ref=e27]: risk_level contains
+        - radiogroup [ref=e28]:
+          - generic [ref=e30]:
+            - radio "Find and Email" [checked]
+            - generic [ref=e31] [cursor=pointer]: Find and Email
+          - generic [ref=e32]:
+            - radio "Overview Dashboard"
+            - generic [ref=e33] [cursor=pointer]: Overview Dashboard
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - paragraph [ref=e38]: Shared cohort filters
+          - paragraph [ref=e39]: Refine the learner cohort once and keep it across both screens.
+        - generic [ref=e40]:
+          - generic [ref=e42]: 30 matched
+          - generic [ref=e44]: 30 total
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - paragraph [ref=e47]: Match logic
+          - radiogroup [ref=e48]:
+            - generic [ref=e50]:
+              - radio "Match all rules" [checked]
+              - generic [ref=e51] [cursor=pointer]: Match all rules
+            - generic [ref=e52]:
+              - radio "Match any rule"
+              - generic [ref=e53] [cursor=pointer]: Match any rule
+        - generic [ref=e54]:
+          - paragraph [ref=e55]: Current criteria
+          - paragraph [ref=e56]: risk_level contains
+      - generic [ref=e761]:
+        - generic [ref=e762]:
+          - generic [ref=e763]: Field
+          - generic [ref=e764]:
+            - textbox "Field" [ref=e765]: Student profile · Risk level
+            - generic:
+              - img
+        - generic [ref=e766]:
+          - generic [ref=e767]: Operator
+          - generic [ref=e768]:
+            - textbox "Operator" [ref=e769] [cursor=pointer]: contains
+            - generic:
+              - img
+        - generic [ref=e770]:
+          - generic [ref=e771]: Value
+          - textbox "Value" [ref=e773]
+        - button "Remove rule 1" [ref=e775] [cursor=pointer]:
+          - img [ref=e777]
+      - generic [ref=e57]:
+        - button "Add rule" [ref=e58] [cursor=pointer]:
+          - generic [ref=e59]:
+            - img [ref=e61]
+            - generic [ref=e63]: Add rule
+        - button "Reset filters" [ref=e64] [cursor=pointer]:
+          - generic [ref=e65]:
+            - img [ref=e67]
+            - generic [ref=e71]: Reset filters
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - paragraph [ref=e75]: Matched cohort
+          - heading "30" [level=2] [ref=e780]
+        - generic [ref=e77]:
+          - paragraph [ref=e78]: Avg engagement
+          - heading "62.37%" [level=2] [ref=e781]
+        - generic [ref=e80]:
+          - paragraph [ref=e81]: Avg major assessment
+          - heading "64.21%" [level=2] [ref=e782]
+        - generic [ref=e83]:
+          - paragraph [ref=e84]: Needs attention
+          - heading "9" [level=2] [ref=e783]
+      - generic [ref=e87]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - paragraph [ref=e93]: Find and Email
+              - paragraph [ref=e94]: Filtered student list
+            - generic [ref=e96]: 30 recipients selected
+          - paragraph [ref=e97]: Select specific students or leave the selection empty to target the full filtered cohort.
+          - generic [ref=e98]:
+            - table [ref=e102]:
+              - rowgroup [ref=e103]:
+                - row "Select all records Student Email Program Risk Weekly tasks Major avg" [ref=e104]:
+                  - columnheader "Select all records" [ref=e105]:
+                    - generic [ref=e108]:
+                      - checkbox "Select all records" [ref=e109] [cursor=pointer]
+                      - img
+                  - columnheader "Student" [ref=e110]:
+                    - generic "Student" [ref=e113]
+                  - columnheader "Email" [ref=e114]:
+                    - generic "Email" [ref=e117]
+                  - columnheader "Program" [ref=e118]:
+                    - generic "Program" [ref=e121]
+                  - columnheader "Risk" [ref=e122]:
+                    - generic "Risk" [ref=e125]
+                  - columnheader "Weekly tasks" [ref=e126]:
+                    - generic "Weekly tasks" [ref=e129]
+                  - columnheader "Major avg" [ref=e130]:
+                    - generic "Major avg" [ref=e133]
+              - rowgroup [ref=e134]:
+                - row "Select record 1 Nicholas Arnold snarno259@students.wis2002.demo.edu.au Bachelor of Science (Data Science) Monitor 34.29% 50%" [ref=e135]:
+                  - cell "Select record 1" [ref=e136]:
+                    - generic [ref=e139]:
+                      - checkbox "Select record 1" [ref=e140] [cursor=pointer]
+                      - img
+                  - cell "Nicholas Arnold" [ref=e141]
+                  - cell "snarno259@students.wis2002.demo.edu.au" [ref=e142]
+                  - cell "Bachelor of Science (Data Science)" [ref=e143]
+                  - cell "Monitor" [ref=e144]
+                  - cell "34.29%" [ref=e145]
+                  - cell "50%" [ref=e146]
+                - row "Select record 2 George Daniel sgdani949@students.wis2002.demo.edu.au Master of Computer Science Monitor 60% 62.33%" [ref=e784]:
+                  - cell "Select record 2" [ref=e785]:
+                    - generic [ref=e788]:
+                      - checkbox "Select record 2" [ref=e789] [cursor=pointer]
+                      - img
+                  - cell "George Daniel" [ref=e790]
+                  - cell "sgdani949@students.wis2002.demo.edu.au" [ref=e791]
+                  - cell "Master of Computer Science" [ref=e792]
+                  - cell "Monitor" [ref=e793]
+                  - cell "60%" [ref=e794]
+                  - cell "62.33%" [ref=e795]
+                - row "Select record 3 Christopher Hall schall718@students.wis2002.demo.edu.au Master of Information Technology Monitor 77.14% 69.67%" [ref=e796]:
+                  - cell "Select record 3" [ref=e797]:
+                    - generic [ref=e800]:
+                      - checkbox "Select record 3" [ref=e801] [cursor=pointer]
+                      - img
+                  - cell "Christopher Hall" [ref=e802]
+                  - cell "schall718@students.wis2002.demo.edu.au" [ref=e803]
+                  - cell "Master of Information Technology" [ref=e804]
+                  - cell "Monitor" [ref=e805]
+                  - cell "77.14%" [ref=e806]
+                  - cell "69.67%" [ref=e807]
+                - row "Select record 4 Danielle Johnson sdjohn754@students.wis2002.demo.edu.au Bachelor of Computer Science Monitor 42.86% 72.33%" [ref=e808]:
+                  - cell "Select record 4" [ref=e809]:
+                    - generic [ref=e812]:
+                      - checkbox "Select record 4" [ref=e813] [cursor=pointer]
+                      - img
+                  - cell "Danielle Johnson" [ref=e814]
+                  - cell "sdjohn754@students.wis2002.demo.edu.au" [ref=e815]
+                  - cell "Bachelor of Computer Science" [ref=e816]
+                  - cell "Monitor" [ref=e817]
+                  - cell "42.86%" [ref=e818]
+                  - cell "72.33%" [ref=e819]
+                - row "Select record 5 Jeffrey Lawrence sjlawr338@students.wis2002.demo.edu.au Bachelor of Information Technology Monitor 60% 56%" [ref=e820]:
+                  - cell "Select record 5" [ref=e821]:
+                    - generic [ref=e824]:
+                      - checkbox "Select record 5" [ref=e825] [cursor=pointer]
+                      - img
+                  - cell "Jeffrey Lawrence" [ref=e826]
+                  - cell "sjlawr338@students.wis2002.demo.edu.au" [ref=e827]
+                  - cell "Bachelor of Information Technology" [ref=e828]
+                  - cell "Monitor" [ref=e829]
+                  - cell "60%" [ref=e830]
+                  - cell "56%" [ref=e831]
+                - row "Select record 6 Deborah Lynch sdlync665@students.wis2002.demo.edu.au Master of Information Technology Monitor 51.43% 66%" [ref=e832]:
+                  - cell "Select record 6" [ref=e833]:
+                    - generic [ref=e836]:
+                      - checkbox "Select record 6" [ref=e837] [cursor=pointer]
+                      - img
+                  - cell "Deborah Lynch" [ref=e838]
+                  - cell "sdlync665@students.wis2002.demo.edu.au" [ref=e839]
+                  - cell "Master of Information Technology" [ref=e840]
+                  - cell "Monitor" [ref=e841]
+                  - cell "51.43%" [ref=e842]
+                  - cell "66%" [ref=e843]
+                - row "Select record 7 Patricia Miller spmill242@students.wis2002.demo.edu.au Bachelor of Computer Science Monitor 37.14% 65.33%" [ref=e844]:
+                  - cell "Select record 7" [ref=e845]:
+                    - generic [ref=e848]:
+                      - checkbox "Select record 7" [ref=e849] [cursor=pointer]
+                      - img
+                  - cell "Patricia Miller" [ref=e850]
+                  - cell "spmill242@students.wis2002.demo.edu.au" [ref=e851]
+                  - cell "Bachelor of Computer Science" [ref=e852]
+                  - cell "Monitor" [ref=e853]
+                  - cell "37.14%" [ref=e854]
+                  - cell "65.33%" [ref=e855]
+                - row "Select record 8 Melanie Munoz smmuno877@students.wis2002.demo.edu.au Bachelor of Engineering (Software) Monitor 51.43% 79.5%" [ref=e856]:
+                  - cell "Select record 8" [ref=e857]:
+                    - generic [ref=e860]:
+                      - checkbox "Select record 8" [ref=e861] [cursor=pointer]
+                      - img
+                  - cell "Melanie Munoz" [ref=e862]
+                  - cell "smmuno877@students.wis2002.demo.edu.au" [ref=e863]
+                  - cell "Bachelor of Engineering (Software)" [ref=e864]
+                  - cell "Monitor" [ref=e865]
+                  - cell "51.43%" [ref=e866]
+                  - cell "79.5%" [ref=e867]
+                - row "Select record 9 Craig Ramirez scrami926@students.wis2002.demo.edu.au Bachelor of Information Technology Monitor 65.71% 77%" [ref=e868]:
+                  - cell "Select record 9" [ref=e869]:
+                    - generic [ref=e872]:
+                      - checkbox "Select record 9" [ref=e873] [cursor=pointer]
+                      - img
+                  - cell "Craig Ramirez" [ref=e874]
+                  - cell "scrami926@students.wis2002.demo.edu.au" [ref=e875]
+                  - cell "Bachelor of Information Technology" [ref=e876]
+                  - cell "Monitor" [ref=e877]
+                  - cell "65.71%" [ref=e878]
+                  - cell "77%" [ref=e879]
+                - row "Select record 10 Janet Williams sjwill489@students.wis2002.demo.edu.au Bachelor of Computer Science Monitor 74.29% 57.33%" [ref=e880]:
+                  - cell "Select record 10" [ref=e881]:
+                    - generic [ref=e884]:
+                      - checkbox "Select record 10" [ref=e885] [cursor=pointer]
+                      - img
+                  - cell "Janet Williams" [ref=e886]
+                  - cell "sjwill489@students.wis2002.demo.edu.au" [ref=e887]
+                  - cell "Bachelor of Computer Science" [ref=e888]
+                  - cell "Monitor" [ref=e889]
+                  - cell "74.29%" [ref=e890]
+                  - cell "57.33%" [ref=e891]
+                - row "Select record 11 Mitchell Clark smclar649@students.wis2002.demo.edu.au Bachelor of Computer Science Needs attention 31.43% 35%" [ref=e892]:
+                  - cell "Select record 11" [ref=e893]:
+                    - generic [ref=e896]:
+                      - checkbox "Select record 11" [ref=e897] [cursor=pointer]
+                      - img
+                  - cell "Mitchell Clark" [ref=e898]
+                  - cell "smclar649@students.wis2002.demo.edu.au" [ref=e899]
+                  - cell "Bachelor of Computer Science" [ref=e900]
+                  - cell "Needs attention" [ref=e901]
+                  - cell "31.43%" [ref=e902]
+                  - cell "35%" [ref=e903]
+                - row "Select record 12 Cynthia Diaz scdiaz847@students.wis2002.demo.edu.au Master of Cyber Security Needs attention 28.57% 69.67%" [ref=e904]:
+                  - cell "Select record 12" [ref=e905]:
+                    - generic [ref=e908]:
+                      - checkbox "Select record 12" [ref=e909] [cursor=pointer]
+                      - img
+                  - cell "Cynthia Diaz" [ref=e910]
+                  - cell "scdiaz847@students.wis2002.demo.edu.au" [ref=e911]
+                  - cell "Master of Cyber Security" [ref=e912]
+                  - cell "Needs attention" [ref=e913]
+                  - cell "28.57%" [ref=e914]
+                  - cell "69.67%" [ref=e915]
+                - row "Select record 13 Debra Gardner sdgard195@students.wis2002.demo.edu.au Bachelor of Science (Data Science) Needs attention 14.29% 15.5%" [ref=e916]:
+                  - cell "Select record 13" [ref=e917]:
+                    - generic [ref=e920]:
+                      - checkbox "Select record 13" [ref=e921] [cursor=pointer]
+                      - img
+                  - cell "Debra Gardner" [ref=e922]
+                  - cell "sdgard195@students.wis2002.demo.edu.au" [ref=e923]
+                  - cell "Bachelor of Science (Data Science)" [ref=e924]
+                  - cell "Needs attention" [ref=e925]
+                  - cell "14.29%" [ref=e926]
+                  - cell "15.5%" [ref=e927]
+                - row "Select record 14 Maria Montgomery smmont881@students.wis2002.demo.edu.au Master of Computer Science Needs attention 28.57% 48.5%" [ref=e928]:
+                  - cell "Select record 14" [ref=e929]:
+                    - generic [ref=e932]:
+                      - checkbox "Select record 14" [ref=e933] [cursor=pointer]
+                      - img
+                  - cell "Maria Montgomery" [ref=e934]
+                  - cell "smmont881@students.wis2002.demo.edu.au" [ref=e935]
+                  - cell "Master of Computer Science" [ref=e936]
+                  - cell "Needs attention" [ref=e937]
+                  - cell "28.57%" [ref=e938]
+                  - cell "48.5%" [ref=e939]
+                - row "Select record 15 Matthew Moore smmoor325@students.wis2002.demo.edu.au Master of Cyber Security Needs attention 11.43% 28%" [ref=e940]:
+                  - cell "Select record 15" [ref=e941]:
+                    - generic [ref=e944]:
+                      - checkbox "Select record 15" [ref=e945] [cursor=pointer]
+                      - img
+                  - cell "Matthew Moore" [ref=e946]
+                  - cell "smmoor325@students.wis2002.demo.edu.au" [ref=e947]
+                  - cell "Master of Cyber Security" [ref=e948]
+                  - cell "Needs attention" [ref=e949]
+                  - cell "11.43%" [ref=e950]
+                  - cell "28%" [ref=e951]
+                - row "Select record 16 Jill Rhodes sjrhod350@students.wis2002.demo.edu.au Bachelor of Science (Data Science) Needs attention 42.86% 38%" [ref=e952]:
+                  - cell "Select record 16" [ref=e953]:
+                    - generic [ref=e956]:
+                      - checkbox "Select record 16" [ref=e957] [cursor=pointer]
+                      - img
+                  - cell "Jill Rhodes" [ref=e958]
+                  - cell "sjrhod350@students.wis2002.demo.edu.au" [ref=e959]
+                  - cell "Bachelor of Science (Data Science)" [ref=e960]
+                  - cell "Needs attention" [ref=e961]
+                  - cell "42.86%" [ref=e962]
+                  - cell "38%" [ref=e963]
+                - row "Select record 17 Susan Rogers ssroge703@students.wis2002.demo.edu.au Master of Information Technology Needs attention 25.71% 35%" [ref=e964]:
+                  - cell "Select record 17" [ref=e965]:
+                    - generic [ref=e968]:
+                      - checkbox "Select record 17" [ref=e969] [cursor=pointer]
+                      - img
+                  - cell "Susan Rogers" [ref=e970]
+                  - cell "ssroge703@students.wis2002.demo.edu.au" [ref=e971]
+                  - cell "Master of Information Technology" [ref=e972]
+                  - cell "Needs attention" [ref=e973]
+                  - cell "25.71%" [ref=e974]
+                  - cell "35%" [ref=e975]
+                - row "Select record 18 Lisa Smith slsmit674@students.wis2002.demo.edu.au Bachelor of Science (Data Science) Needs attention 28.57% 47%" [ref=e976]:
+                  - cell "Select record 18" [ref=e977]:
+                    - generic [ref=e980]:
+                      - checkbox "Select record 18" [ref=e981] [cursor=pointer]
+                      - img
+                  - cell "Lisa Smith" [ref=e982]
+                  - cell "slsmit674@students.wis2002.demo.edu.au" [ref=e983]
+                  - cell "Bachelor of Science (Data Science)" [ref=e984]
+                  - cell "Needs attention" [ref=e985]
+                  - cell "28.57%" [ref=e986]
+                  - cell "47%" [ref=e987]
+                - row "Select record 19 Joshua Walker sjwalk125@students.wis2002.demo.edu.au Master of Information Technology Needs attention 11.43% Pending" [ref=e988]:
+                  - cell "Select record 19" [ref=e989]:
+                    - generic [ref=e992]:
+                      - checkbox "Select record 19" [ref=e993] [cursor=pointer]
+                      - img
+                  - cell "Joshua Walker" [ref=e994]
+                  - cell "sjwalk125@students.wis2002.demo.edu.au" [ref=e995]
+                  - cell "Master of Information Technology" [ref=e996]
+                  - cell "Needs attention" [ref=e997]
+                  - cell "11.43%" [ref=e998]
+                  - cell "Pending" [ref=e999]
+                - row "Select record 20 Lindsay Blair slblai814@students.wis2002.demo.edu.au Master of Data Science On track 57.14% 72.67%" [ref=e1000]:
+                  - cell "Select record 20" [ref=e1001]:
+                    - generic [ref=e1004]:
+                      - checkbox "Select record 20" [ref=e1005] [cursor=pointer]
+                      - img
+                  - cell "Lindsay Blair" [ref=e1006]
+                  - cell "slblai814@students.wis2002.demo.edu.au" [ref=e1007]
+                  - cell "Master of Data Science" [ref=e1008]
+                  - cell "On track" [ref=e1009]
+                  - cell "57.14%" [ref=e1010]
+                  - cell "72.67%" [ref=e1011]
+                - row "Select record 21 Christopher Davis scdavi928@students.wis2002.demo.edu.au Bachelor of Information Technology On track 65.71% 76.5%" [ref=e1012]:
+                  - cell "Select record 21" [ref=e1013]:
+                    - generic [ref=e1016]:
+                      - checkbox "Select record 21" [ref=e1017] [cursor=pointer]
+                      - img
+                  - cell "Christopher Davis" [ref=e1018]
+                  - cell "scdavi928@students.wis2002.demo.edu.au" [ref=e1019]
+                  - cell "Bachelor of Information Technology" [ref=e1020]
+                  - cell "On track" [ref=e1021]
+                  - cell "65.71%" [ref=e1022]
+                  - cell "76.5%" [ref=e1023]
+                - row "Select record 22 Amanda Dudley sadudl448@students.wis2002.demo.edu.au Master of Information Technology On track 71.43% 73.67%" [ref=e1024]:
+                  - cell "Select record 22" [ref=e1025]:
+                    - generic [ref=e1028]:
+                      - checkbox "Select record 22" [ref=e1029] [cursor=pointer]
+                      - img
+                  - cell "Amanda Dudley" [ref=e1030]
+                  - cell "sadudl448@students.wis2002.demo.edu.au" [ref=e1031]
+                  - cell "Master of Information Technology" [ref=e1032]
+                  - cell "On track" [ref=e1033]
+                  - cell "71.43%" [ref=e1034]
+                  - cell "73.67%" [ref=e1035]
+                - row "Select record 23 Anthony Gonzalez sagonz132@students.wis2002.demo.edu.au Bachelor of Information Technology On track 77.14% 87.33%" [ref=e1036]:
+                  - cell "Select record 23" [ref=e1037]:
+                    - generic [ref=e1040]:
+                      - checkbox "Select record 23" [ref=e1041] [cursor=pointer]
+                      - img
+                  - cell "Anthony Gonzalez" [ref=e1042]
+                  - cell "sagonz132@students.wis2002.demo.edu.au" [ref=e1043]
+                  - cell "Bachelor of Information Technology" [ref=e1044]
+                  - cell "On track" [ref=e1045]
+                  - cell "77.14%" [ref=e1046]
+                  - cell "87.33%" [ref=e1047]
+                - row "Select record 24 Frank Gray sfgray691@students.wis2002.demo.edu.au Bachelor of Science (Data Science) On track 74.29% 84%" [ref=e1048]:
+                  - cell "Select record 24" [ref=e1049]:
+                    - generic [ref=e1052]:
+                      - checkbox "Select record 24" [ref=e1053] [cursor=pointer]
+                      - img
+                  - cell "Frank Gray" [ref=e1054]
+                  - cell "sfgray691@students.wis2002.demo.edu.au" [ref=e1055]
+                  - cell "Bachelor of Science (Data Science)" [ref=e1056]
+                  - cell "On track" [ref=e1057]
+                  - cell "74.29%" [ref=e1058]
+                  - cell "84%" [ref=e1059]
+                - row "Select record 25 Robert Johnson srjohn792@students.wis2002.demo.edu.au Bachelor of Computer Science On track 80% 73.67%" [ref=e1060]:
+                  - cell "Select record 25" [ref=e1061]:
+                    - generic [ref=e1064]:
+                      - checkbox "Select record 25" [ref=e1065] [cursor=pointer]
+                      - img
+                  - cell "Robert Johnson" [ref=e1066]
+                  - cell "srjohn792@students.wis2002.demo.edu.au" [ref=e1067]
+                  - cell "Bachelor of Computer Science" [ref=e1068]
+                  - cell "On track" [ref=e1069]
+                  - cell "80%" [ref=e1070]
+                  - cell "73.67%" [ref=e1071]
+                - row "Select record 26 Michelle Ray smray204@students.wis2002.demo.edu.au Bachelor of Computer Science On track 71.43% 84%" [ref=e1072]:
+                  - cell "Select record 26" [ref=e1073]:
+                    - generic [ref=e1076]:
+                      - checkbox "Select record 26" [ref=e1077] [cursor=pointer]
+                      - img
+                  - cell "Michelle Ray" [ref=e1078]
+                  - cell "smray204@students.wis2002.demo.edu.au" [ref=e1079]
+                  - cell "Bachelor of Computer Science" [ref=e1080]
+                  - cell "On track" [ref=e1081]
+                  - cell "71.43%" [ref=e1082]
+                  - cell "84%" [ref=e1083]
+                - row "Select record 27 Jeremy Roberts sjrobe467@students.wis2002.demo.edu.au Master of Computer Science On track 94.29% 90%" [ref=e1084]:
+                  - cell "Select record 27" [ref=e1085]:
+                    - generic [ref=e1088]:
+                      - checkbox "Select record 27" [ref=e1089] [cursor=pointer]
+                      - img
+                  - cell "Jeremy Roberts" [ref=e1090]
+                  - cell "sjrobe467@students.wis2002.demo.edu.au" [ref=e1091]
+                  - cell "Master of Computer Science" [ref=e1092]
+                  - cell "On track" [ref=e1093]
+                  - cell "94.29%" [ref=e1094]
+                  - cell "90%" [ref=e1095]
+                - row "Select record 28 Jeffery Wagner sjwagn704@students.wis2002.demo.edu.au Master of Data Science On track 68.57% 77.33%" [ref=e1096]:
+                  - cell "Select record 28" [ref=e1097]:
+                    - generic [ref=e1100]:
+                      - checkbox "Select record 28" [ref=e1101] [cursor=pointer]
+                      - img
+                  - cell "Jeffery Wagner" [ref=e1102]
+                  - cell "sjwagn704@students.wis2002.demo.edu.au" [ref=e1103]
+                  - cell "Master of Data Science" [ref=e1104]
+                  - cell "On track" [ref=e1105]
+                  - cell "68.57%" [ref=e1106]
+                  - cell "77.33%" [ref=e1107]
+                - row "Select record 29 Linda Wolfe slwolf833@students.wis2002.demo.edu.au Master of Data Science On track 77.14% 93.33%" [ref=e1108]:
+                  - cell "Select record 29" [ref=e1109]:
+                    - generic [ref=e1112]:
+                      - checkbox "Select record 29" [ref=e1113] [cursor=pointer]
+                      - img
+                  - cell "Linda Wolfe" [ref=e1114]
+                  - cell "slwolf833@students.wis2002.demo.edu.au" [ref=e1115]
+                  - cell "Master of Data Science" [ref=e1116]
+                  - cell "On track" [ref=e1117]
+                  - cell "77.14%" [ref=e1118]
+                  - cell "93.33%" [ref=e1119]
+                - row "Select record 30 Joseph Zuniga sjzuni487@students.wis2002.demo.edu.au Bachelor of Computer Science On track 74.29% 77.33%" [ref=e1120]:
+                  - cell "Select record 30" [ref=e1121]:
+                    - generic [ref=e1124]:
+                      - checkbox "Select record 30" [ref=e1125] [cursor=pointer]
+                      - img
+                  - cell "Joseph Zuniga" [ref=e1126]
+                  - cell "sjzuni487@students.wis2002.demo.edu.au" [ref=e1127]
+                  - cell "Bachelor of Computer Science" [ref=e1128]
+                  - cell "On track" [ref=e1129]
+                  - cell "74.29%" [ref=e1130]
+                  - cell "77.33%" [ref=e1131]
+            - generic:
+              - generic:
+                - img
+              - generic: No records
+        - generic [ref=e496]:
+          - generic [ref=e498]:
+            - generic [ref=e499]:
+              - generic [ref=e500]:
+                - paragraph [ref=e501]: Outreach composer
+                - paragraph [ref=e502]: Draft, personalize, and simulate the message.
+              - img [ref=e503]
+            - generic [ref=e506]:
+              - generic [ref=e507]: OpenAI API key
+              - paragraph [ref=e508]: Save once to enable GenAI email drafting.
+              - generic [ref=e509]:
+                - textbox "OpenAI API key" [ref=e511]
+                - button [ref=e513] [cursor=pointer]:
+                  - img [ref=e515]
+            - button "Save API key to .env" [ref=e517] [cursor=pointer]:
+              - generic [ref=e519]: Save API key to .env
+            - generic [ref=e520]:
+              - generic [ref=e521]: Template
+              - generic [ref=e522]:
+                - textbox "Template" [ref=e523] [cursor=pointer]: Supportive check-in
+                - generic:
+                  - img
+            - generic [ref=e524]:
+              - generic [ref=e525]: Subject
+              - textbox "Subject" [ref=e527]: Checking in on your progress in WIS2002
+            - generic [ref=e528]:
+              - generic [ref=e530]:
+                - button "Bold" [ref=e531] [cursor=pointer]:
+                  - img [ref=e532]
+                - button "Italic" [ref=e536] [cursor=pointer]:
+                  - img [ref=e537]
+                - button "Underline" [ref=e540] [cursor=pointer]:
+                  - img [ref=e541]
+                - button "Bullet list" [ref=e544] [cursor=pointer]:
+                  - img [ref=e545]
+                - button "Ordered list" [ref=e547] [cursor=pointer]:
+                  - img [ref=e548]
+                - button "Link" [ref=e552] [cursor=pointer]:
+                  - img [ref=e553]
+              - textbox [ref=e560]:
+                - paragraph [ref=e561]: "Hi {{ first_name }},"
+                - paragraph [ref=e562]:
+                  - text: I am reaching out because the current cohort filter is
+                  - strong [ref=e563]: "{{ criteria_summary }}"
+                  - text: . I wanted to check whether there are any barriers affecting your participation in WIS2002.
+                - paragraph [ref=e564]: "Your weekly task completion is currently {{ weekly_activity_percentage }}%. If you would like support planning your next steps, please reply and we can work through it together."
+                - paragraph [ref=e565]:
+                  - text: Kind regards,
+                  - text: Course educator
+            - generic [ref=e566]:
+              - generic [ref=e568] [cursor=pointer]: "{{ first_name }}"
+              - generic [ref=e570] [cursor=pointer]: "{{ last_name }}"
+              - generic [ref=e572] [cursor=pointer]: "{{ full_name }}"
+              - generic [ref=e574] [cursor=pointer]: "{{ email }}"
+              - generic [ref=e576] [cursor=pointer]: "{{ degree_program }}"
+              - generic [ref=e578] [cursor=pointer]: "{{ criteria_summary }}"
+              - generic [ref=e580] [cursor=pointer]: "{{ weekly_activity_percentage }}"
+              - generic [ref=e582] [cursor=pointer]: "{{ major_assessment_average }}"
+              - generic [ref=e584] [cursor=pointer]: "{{ engagement_index }}"
+            - generic [ref=e585]:
+              - generic [ref=e586]: Ask GenAI to improve the email
+              - textbox "Ask GenAI to improve the email" [ref=e588]: Write a check-in email for this cohort that acknowledges their recent participation pattern and offers next-step support.
+            - generic [ref=e589]:
+              - generic [ref=e590]: Optional guidance
+              - textbox "Optional guidance" [ref=e592]
+            - button "Generate draft with AI" [ref=e593] [cursor=pointer]:
+              - generic [ref=e594]:
+                - img [ref=e596]
+                - generic [ref=e598]: Generate draft with AI
+            - button "Simulate send" [ref=e599] [cursor=pointer]:
+              - generic [ref=e600]:
+                - img [ref=e602]
+                - generic [ref=e604]: Simulate send
+          - generic [ref=e606]:
+            - paragraph [ref=e607]: Preview
+            - paragraph [ref=e608]: Sample merge for the first selected student
+            - generic [ref=e609]:
+              - paragraph [ref=e1132]: Hi Nicholas,
+              - paragraph [ref=e1133]:
+                - text: I am reaching out because the current cohort filter is
+                - strong [ref=e1134]: risk_level contains
+                - text: . I wanted to check whether there are any barriers affecting your participation in WIS2002.
+              - paragraph [ref=e1135]: Your weekly task completion is currently 34.29%. If you would like support planning your next steps, please reply and we can work through it together.
+              - paragraph [ref=e1136]:
+                - text: Kind regards,
+                - text: Course educator
